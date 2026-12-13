@@ -1,12 +1,10 @@
-import XEUtils from 'xe-utils'
-import { NavVO, otherUrl } from './nav'
-import { designNavConfig } from './design'
+import { NavVO } from '@/common/nav'
 
-XEUtils.eachTree(XEUtils.slice(designNavConfig.children, 0, 1), (item, index, items, path, parentItem, nodes) => {
-  if (nodes.length <= 2) {
-    item.isExpand = true
-  }
-})
+import { formDesignNavConfig } from './components/form-design'
+import { listDesignNavConfig } from './components/list-design'
+
+formDesignNavConfig.isExpand = true
+listDesignNavConfig.isExpand = true
 
 export const navConfigList: NavVO[] = [
   {
@@ -43,17 +41,17 @@ export const navConfigList: NavVO[] = [
           { i18nKey: 'app.aside.menu.useGlobalCDN', routerLink: { name: 'StartGanttCDN' } }
         ]
       },
-      // {
-      //   i18nKey: 'app.aside.menu.useDesignInsrall',
-      //   children: [
-      //     { i18nKey: 'app.aside.menu.globalInstall', routerLink: { name: 'StartDesignInstall' } },
-      //     { i18nKey: 'app.aside.menu.lazyUseGlobal', routerLink: { name: 'StartDesignUseGlobal' } },
-      //     { i18nKey: 'app.aside.menu.lazyUseImport', routerLink: { name: 'StartDesignUseImport' } },
-      //     { i18nKey: 'app.aside.menu.useGlobalCDN', routerLink: { name: 'StartDesignCDN' } },
-      //     { title: '使用第三方 UI 库', isPlugin: true, linkUrl: `${otherUrl}/#/plugin-render-element/form-design/renderView` },
-      //     { title: '可视化设计器模板', isTemplate: true, linkUrl: 'https://vxeui.com/design-template/' }
-      //   ]
-      // },
+      {
+        i18nKey: 'app.aside.menu.useDesignInsrall',
+        children: [
+          { i18nKey: 'app.aside.menu.globalInstall', routerLink: { name: 'StartDesignInstall' } },
+          // { i18nKey: 'app.aside.menu.lazyUseGlobal', routerLink: { name: 'StartDesignUseGlobal' } },
+          // { i18nKey: 'app.aside.menu.lazyUseImport', routerLink: { name: 'StartDesignUseImport' } },
+          { i18nKey: 'app.aside.menu.useGlobalCDN', routerLink: { name: 'StartDesignCDN' } }
+          // { title: '使用第三方 UI 库', isPlugin: true, linkUrl: `${otherUrl}/#/plugin-render-element/form-design/renderView` },
+          // { title: '可视化设计器模板', isTemplate: true, linkUrl: 'https://vxeui.com/design-template/' }
+        ]
+      },
       { i18nKey: 'app.aside.menu.globalConfig', routerLink: { name: 'StartConfig' } },
       { i18nKey: 'app.aside.menu.globalTheme', routerLink: { name: 'StartTheme' } },
       { i18nKey: 'app.aside.menu.globalIcon', routerLink: { name: 'StartIcons' } },
@@ -77,7 +75,8 @@ export const navConfigList: NavVO[] = [
       { i18nKey: 'app.aside.menu.functions', linkUrl: 'https://util.vxeui.com' }
     ]
   },
-  // ...(designNavConfig.children || []),
+  formDesignNavConfig,
+  listDesignNavConfig,
   {
     title: 'API',
     icon: 'vxe-icon-doc-search',

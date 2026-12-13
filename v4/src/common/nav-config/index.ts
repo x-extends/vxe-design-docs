@@ -1,12 +1,10 @@
-import XEUtils from 'xe-utils'
-import { NavVO, otherUrl } from './nav'
-import { designNavConfig } from './design'
+import { NavVO } from '@/common/nav'
 
-XEUtils.eachTree(XEUtils.slice(designNavConfig.children, 0, 1), (item, index, items, path, parentItem, nodes) => {
-  if (nodes.length <= 2) {
-    item.isExpand = true
-  }
-})
+import { formDesignNavConfig } from './components/form-design'
+import { listDesignNavConfig } from './components/list-design'
+
+formDesignNavConfig.isExpand = true
+listDesignNavConfig.isExpand = true
 
 export const navConfigList: NavVO[] = [
   {
@@ -77,7 +75,8 @@ export const navConfigList: NavVO[] = [
       { i18nKey: 'app.aside.menu.functions', linkUrl: 'https://util.vxeui.com' }
     ]
   },
-  ...(designNavConfig.children || []),
+  formDesignNavConfig,
+  listDesignNavConfig,
   {
     title: 'API',
     icon: 'vxe-icon-doc-search',
