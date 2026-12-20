@@ -1,7 +1,7 @@
 import { NavVO } from '@/common/nav'
 
-import { formDesignNavConfig } from './components/form-design'
-import { listDesignNavConfig } from './components/list-design'
+import { formDesignNavConfig } from './modules/form-design'
+import { listDesignNavConfig } from './modules/list-design'
 
 formDesignNavConfig.isExpand = true
 listDesignNavConfig.isExpand = true
@@ -64,6 +64,7 @@ export const navConfigList: NavVO[] = [
         ]
       },
       { i18nKey: 'app.aside.menu.globalPermission', routerLink: { name: 'StartPermission' } },
+      { i18nKey: 'app.aside.menu.globalSkill', routerLink: { name: 'StartSkill' } },
       { i18nKey: 'app.aside.menu.globalScrollbar', routerLink: { name: 'StartScrollbar' } }
     ]
   },

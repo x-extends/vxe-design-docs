@@ -1,7 +1,7 @@
 import { NavVO } from '@/common/nav'
 
-import { formDesignNavConfig } from './components/form-design'
-import { listDesignNavConfig } from './components/list-design'
+import { formDesignNavConfig } from './modules/form-design'
+import { listDesignNavConfig } from './modules/list-design'
 
 formDesignNavConfig.isExpand = true
 listDesignNavConfig.isExpand = true
@@ -72,6 +72,7 @@ export const navConfigList: NavVO[] = [
     icon: 'vxe-icon-tools',
     children: [
       { i18nKey: 'app.aside.menu.clipboard', routerLink: { name: 'ToolClipboard' } },
+      { i18nKey: 'app.aside.menu.globalSkill', routerLink: { name: 'StartSkill' } },
       { i18nKey: 'app.aside.menu.functions', linkUrl: 'https://util.vxeui.com' }
     ]
   },
