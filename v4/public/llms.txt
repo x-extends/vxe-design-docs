@@ -4,10 +4,7 @@ A PC-based visual designer based on Vxe UI, used for building zero-code and low-
 
 ## Design of Contents
 
-- [vxe-flow-design API](/#/vxe-flow-design/api)
-- [vxe-flow-view API](/#/vxe-flow-view/api)
-- [vxe-form-design API](/#/vxe-form-design/api)
-- [vxe-form-view API](/#/vxe-form-view/api)
-- [vxe-list-design API](/#/vxe-list-design/api)
-- [vxe-list-view API](/#/vxe-list-view/api)
+- [vxe-form-design](/v4/references/form-design.md): FormDesign 表单设计器：表单设计器、低代码表单搭建
+- [vxe-list-design](/v4/references/list-design.md): ListDesign 列表设计器：列表设计器、低代码列表搭建
+- [vxe-flow-design](/v4/references/flow-design.md): FlowDesign 流程设计器：流程图设计器（本版本占位组件，无详细 API/示例）
 
